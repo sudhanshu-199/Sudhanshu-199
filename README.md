@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on NGO Networking Platform<br><br>👯 I’m looking to collaborate on Open Source & Social Impact Projects<br><br>🤝 I’m looking for help with System Design, AI Integration & Cloud Deployment<br><br>🌱 I’m currently learning Data Science, AI/ML, and Full-Stack Development<br><br>💬 Ask me about Python, C++, Web Development, GitHub & DSA<br><br>⚡ Fun fact: I love building projects that solve real-world problems and create social impact.
+🔭 I’m currently working on NGO Networking Platform<br><br>👯 I’m looking to collaborate on Open Source Projects<br><br>🤝 I’m looking for help with System Design, AI Integration & Cloud Deployment<br><br>🌱 I’m currently learning Data Science, AI/ML, and Full-Stack Development<br><br>💬 Ask me about Python, C++, Web Development, GitHub & DSA<br><br>⚡ Fun fact: I love building projects that solve real-world problems and create social impact.
 
 
 ## 🌐 Socials:
